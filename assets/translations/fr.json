@@ -1,0 +1,14 @@
+{
+  "app_title": "🤣 Application Blague",
+  "choose_category": "Choisir la catégorie",
+  "get_joke": "Obtenir une blague",
+  "failed": "Échec du chargement de la blague 😢",
+  "next_joke": "Blague suivante",
+  "any": "N'importe lequel",
+  "programming": "Programmation",
+  "misc": "Divers",
+  "dark": "Sombre",
+  "pun": "Jeu de mots",
+  "spooky": "Effrayant",
+  "christmas": "Noël"
+}

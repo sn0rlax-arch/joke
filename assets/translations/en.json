@@ -1,0 +1,14 @@
+{
+  "app_title": "🤣 Joke App",
+  "choose_category": "Choose Category",
+  "get_joke": "Get Joke",
+  "failed": "Failed to load joke 😢",
+  "next_joke": "Next Joke",
+  "any": "Any",
+  "programming": "Programming",
+  "misc": "Misc",
+  "dark": "Dark",
+  "pun": "Pun",
+  "spooky": "Spooky",
+  "christmas": "Christmas"
+}
